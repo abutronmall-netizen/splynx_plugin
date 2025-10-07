@@ -1,0 +1,16 @@
+{
+    "name": "your-vendor/example-payment-gateway",
+    "description": "ExamplePay payment gateway integration for Splynx 5.1.8554.",
+    "type": "splynx-module",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.8",
+        "splynx/framework": "5.1.*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Splynx\\Module\\ExamplePaymentGateway\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "key": "example-payment-gateway",
+    "name": "Example Payment Gateway",
+    "description": "Integration of ExamplePay payment gateway for Splynx 5.1.8554.",
+    "version": "1.0.0",
+    "author": "Your Company",
+    "url": "https://example.com",
+    "splynx_version": ">=5.1.8554",
+    "autoload": {
+        "psr-4": {
+            "Splynx\\Module\\ExamplePaymentGateway\\": "src/"
+        }
+    }
+}
